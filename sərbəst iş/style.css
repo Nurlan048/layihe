@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+body {
+    background-color: #f8f9fa;
+    color: black;
+    line-height: 1.5;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+.navbar nav a:hover {
+    color: blue;
+}
+.müraciet, .gonder {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+.gonder:hover, .müraciet:hover {
+    background-color: blue;
+}
+.btn-outline {
+    background: transparent;
+    border: 1px solid blue;
+    color: #0056b3;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.badge {
+    background-color: white;
+    color: blue;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.hero-giris {
+    display: flex;
+    padding: 50px 10%;
+    align-items: center;
+}
+.hero-text {
+    flex: 1;
+    padding-right: 5px;
+}
+.hero-text h1 {
+    font-size: 42px;
+    margin: 15px 0;
+    color: black;
+}
+.hero-text p {
+    color: gray;
+    margin-bottom: 25px;
+}
+.hero-duyme {
+    margin-bottom: 45px;
+}
+.hero-sekil {
+    flex: 1;
+    height: 100px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 2px dashed white;
+    height: 100px;
+    width: 100px;
+}
+.hero-sekil img{
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+.melumat {
+    display: flex;
+    gap: 30px;
+}
+.melumat h3 {
+    font-size: 28px;
+    color: blue;
+}
+section {
+    padding: 60px 10%;
+}
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.header h2 {
+    font-size: 32px;
+    color: black;
+    margin-bottom: 10px;
+}
+.section-header p {
+    color: gray;
+}
+.container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+.cards {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    flex: 1;
+    max-width: 400px;
+    box-shadow: 0 4px 12px;
+    border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+}
+.badge {
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.bakalavr { background-color: white; color: #1a56db; }
+.magistr { background-color: white; color: #1a56db; }
+.doktorantura { background-color: white; color: #1a56db; }
+.cards h3 {
+    font-size: 19px;
+    color: black;
+    margin-bottom: 12px;
+}
+.veb {
+    font-size: 14px;
+    color: gray;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+hr {
+    border: none;
+    border-top: 1px solid  white;
+    margin: 15px 0;
+}
+.melumat p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: gray;
+}
+.cards h4 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+.cybersecurity {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+    flex-grow: 1;
+}
+.cybersecurity span {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    color: gray;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+.etrafli {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid #1a56db;
+    color: #1a56db;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+} 
+.etrafli:hover {
+    background-color: #1a56db;
+    color: white;
+}
+.qebulqaydasi {
+    background-color: #1d4ed8;
+    color: white;
+    padding: 40px 60px;
+    margin: 30px 50px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.qebulsiyahisi h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+.qebulsiyahisi p {
+    font-size: 15px;
+    max-width: 550px;
+    margin-bottom: 15px;
+}
+.qebul li {
+    list-style: none;
+    font-size: 14px;
+    margin-bottom: 6px;
+    opacity: 0.9;
+}
+.qebulbuton {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 320px;
+}
+.qeydiyat {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    background-color: white;
+    color: #1d4ed8;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.input-placeholder {
+    height: 40px;
+    border-radius: 6px;
+}
+.about-grid {
+    display: flex;
+    gap: 40px;
+}
+.about-info {
+    flex: 1.5;
+}
+.about-info h4 {
+    margin-bottom: 15px;
+}
+.about-info p {
+    margin-bottom: 15px;
+}
+blockquote {
+    border-left: 4px solid blue;
+    padding-left: 15px;
+    font-style: italic;
+    background: #e1ecf4;
+    padding: 15px;
+    margin-top: 20px;
+    color: black;
+}
+.nailiyyet {
+    flex: 1;
+    background: #2563eb;
+    color: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+.nailiyyet ul {
+    list-style: none;
+    margin: 20px 0;
+}
+.nailiyyet ul li {
+    margin-bottom: 10px;
+}
+.reyting {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 5px;
+}
+.telebe, .contanier {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    flex: 1;
+    min-width: 280px;
+}
+.rolu {
+    color: #0056b3;
+    font-weight: bold;
+}
+.ixtisas {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+hr {
+    margin: 15px 0;
+    border: 0;
+    border-top: 1px solid #eee;
+}
+.kafedra {
+    text-align: center;
+    background: #e1ecf4;
+    padding: 30px;
+    border-radius: 8px;
+    margin-top: 40px;
+}
+.kafedra p {
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+.contact-grid {
+    display: flex;
+    gap: 40px;
+}
+.contact-info-list {
+    flex: 1;
+}
+.info-item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+.contact-form {
+    flex: 1.5;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.btn-blue{
+    color: white;
+    background-color: blue;
+    font-size: 15px;
+}
+.footer {
+    text-align: center;
+    padding: 30px;
+    background: black;
+    color: #ccc;
+    font-size: 14px;
+}
